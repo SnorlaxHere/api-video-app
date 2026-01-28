@@ -1,0 +1,10 @@
+flask
+flask-jwt-extended
+pymongo
+passlib
+python-dotenv
+flask-limiter
+flask-cors
+yt-dlp
+pytest
+bcrypt==3.2.2
